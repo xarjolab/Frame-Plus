@@ -1,0 +1,9 @@
+name: Wunsch / Feature request
+description: Was soll Frame+ können? / What should Frame+ do?
+labels: [enhancement]
+body:
+  - type: textarea
+    attributes:
+      label: Was möchtest du tun? / What do you want to do?
+    validations:
+      required: true

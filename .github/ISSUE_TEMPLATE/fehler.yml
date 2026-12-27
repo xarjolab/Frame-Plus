@@ -1,0 +1,21 @@
+name: Fehler / Bug
+description: Etwas funktioniert nicht / Something is broken
+labels: [bug]
+body:
+  - type: textarea
+    attributes:
+      label: Was ist passiert? / What happened?
+      description: Keine API-Keys oder persönlichen Daten. / No API keys or personal data.
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Schritte zum Nachstellen / Steps to reproduce
+    validations:
+      required: true
+  - type: input
+    attributes:
+      label: Frame+ und macOS Version
+      placeholder: "0.0.1, macOS 26"
+    validations:
+      required: true

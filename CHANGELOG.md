@@ -4,6 +4,8 @@
 
 Erste öffentliche Testversion für den Mac.
 
+Build 26 ersetzt den ersten Download (Build 25), der nicht startete.
+
 - Studios für Video, Bild, Audio und Szenen, dazu Chat mit KI
 - Geschätzte Kosten vor dem Start, Monatsbudget und Warnung bei tiefem Guthaben
 - Lichtbalken mit Prozent und Anzahl, während Aufträge laufen

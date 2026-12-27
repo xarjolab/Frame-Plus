@@ -1,5 +1,10 @@
 # Änderungen
 
+## 0.0.11 (27. Dezember 2026)
+
+- Englische Oberfläche vervollständigt: Modellnamen, Einstellungen, Kurzbefehle und Meldungen an verbundene KI-Programme
+- Auf Macs mit einer anderen Sprache als Deutsch oder Englisch startet Frame+ jetzt auf Englisch
+
 ## 0.0.1 (27. Dezember 2026)
 
 Erste öffentliche Testversion für den Mac.

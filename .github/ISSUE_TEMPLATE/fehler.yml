@@ -16,6 +16,6 @@ body:
   - type: input
     attributes:
       label: Frame+ und macOS Version
-      placeholder: "0.0.12, macOS 26"
+      placeholder: "0.0.13, macOS 26"
     validations:
       required: true

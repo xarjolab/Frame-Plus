@@ -2,7 +2,7 @@
 
 Frame+ enthält Komponenten anderer Projekte. Die vollständigen Lizenztexte liegen im Ordner [`lizenzen/`](lizenzen/) und in der App unter Einstellungen → Über Frame+ → Lizenzen.
 
-Stand: Version 0.0.12, 29. Dezember 2026.
+Stand: Version 0.0.13, 29. Dezember 2026.
 
 | Komponente | Version | Lizenz | Quelle |
 |---|---|---|---|

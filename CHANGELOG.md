@@ -1,5 +1,10 @@
 # Änderungen
 
+## 0.0.13 (29. Dezember 2026)
+
+- Behoben: FLUX und viele weitere Modelle von Kie.ai lehnten jede Datei mit «ist grösser als 0 MB» ab
+- Neu: Guthaben von fal.ai in der oberen Leiste, in der Anbieter-Übersicht und in den Einstellungen. Der API-Key braucht dafür das Recht `billing:usage:read`
+
 ## 0.0.12 (29. Dezember 2026)
 
 - Unvollständige Downloads werden erkannt und nicht mehr als fertiges Ergebnis gespeichert; erneutes Laden kostet nichts

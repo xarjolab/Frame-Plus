@@ -4,7 +4,7 @@
 
 <p align="center"><strong>Deutsch</strong> | <a href="README.en.md">English</a> &nbsp;·&nbsp; <a href="https://arjolab.ch/apps/frame-plus/">arjolab.ch</a></p>
 
-<p align="center">macOS 26 oder neuer · Apple Silicon · signiert und von Apple notarisiert · Testversion 0.0.11</p>
+<p align="center">macOS 26 oder neuer · Apple Silicon · signiert und von Apple notarisiert · Testversion 0.0.12</p>
 
 Du wählst das Modell, schreibst den Prompt und siehst die geschätzten Kosten, bevor etwas startet. Deine Ergebnisse liegen in der Bibliothek auf deinem Mac.
 
@@ -100,7 +100,7 @@ spctl -a -vv "/Applications/Frame+.app"
 
 ## Gut zu wissen
 
-Frame+ 0.0.11 ist eine Testversion. Das Repository enthält keinen Quellcode, nur Informationen und die fertige App. Die Aufnahmen zeigen Beispieldaten aus einer früheren Testversion, einzelne Ansichten können abweichen. Produktbilder, Musik und Stimme im Video sind mit Hilfe von KI entstanden.
+Frame+ 0.0.12 ist eine Testversion. Das Repository enthält keinen Quellcode, nur Informationen und die fertige App. Die Aufnahmen zeigen Beispieldaten aus einer früheren Testversion, einzelne Ansichten können abweichen. Produktbilder, Musik und Stimme im Video sind mit Hilfe von KI entstanden.
 
 [Änderungen](CHANGELOG.md) · [Hilfe](SUPPORT.md) · [Sicherheit](SECURITY.md) · [Lizenzen von Drittkomponenten](LIZENZEN.md)
 

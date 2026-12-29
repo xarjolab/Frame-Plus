@@ -1,5 +1,10 @@
 # Änderungen
 
+## 0.0.12 (29. Dezember 2026)
+
+- Unvollständige Downloads werden erkannt und nicht mehr als fertiges Ergebnis gespeichert; erneutes Laden kostet nichts
+- Neu im Menü eines fertigen Auftrags: «Erneut herunterladen (kostenlos)»
+
 ## 0.0.11 (27. Dezember 2026)
 
 - Englische Oberfläche vervollständigt: Modellnamen, Einstellungen, Kurzbefehle und Meldungen an verbundene KI-Programme

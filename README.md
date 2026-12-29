@@ -4,7 +4,7 @@
 
 <p align="center"><strong>Deutsch</strong> | <a href="README.en.md">English</a> &nbsp;·&nbsp; <a href="https://arjolab.ch/apps/frame-plus/">arjolab.ch</a></p>
 
-<p align="center">macOS 26 oder neuer · Apple Silicon · signiert und von Apple notarisiert · Testversion 0.0.13</p>
+<p align="center">macOS 26 oder neuer · Apple Silicon · signiert und von Apple notarisiert · Testversion 0.0.18</p>
 
 Du wählst das Modell, schreibst den Prompt und siehst die geschätzten Kosten, bevor etwas startet. Deine Ergebnisse liegen in der Bibliothek auf deinem Mac.
 
@@ -22,9 +22,17 @@ Aus Text oder aus deinen Vorlagen. Modell, Format und Auflösung stehen direkt u
 
 Beschreibe die Szene und lege Dauer, Format und Auflösung fest. Je nach Modell dienen auch Bilder, Videos, Ton oder Dokumente als Vorlage.
 
-<p align="center"><img src="bilder/mac-video.png" alt="Video-Studio mit Referenzen und Prompt" width="100%"></p>
+<p align="center"><img src="bilder/video.gif" alt="Video-Studio: Prompt schreiben, generieren, Fortschritt in Prozent, fertiger Clip" width="100%"></p>
 
-**Szenen.** Aus einzelnen Clips wird ein Film: Storyboard, Kamera, Licht und Farbe, am Schluss ein Export als ein Video.
+## Szenen
+
+Aus einzelnen Clips wird ein Film: Storyboard, Kamera, Licht und Farbe, Schnitt und Übergänge, am Schluss ein Export als ein Video.
+
+<p align="center"><img src="bilder/szenen.gif" alt="Film aus vier Szenen, das Storyboard wechselt von Szene zu Szene" width="100%"></p>
+
+Beginne mit deiner Idee oder mit einem fertigen Ablauf: Kurzgeschichte, Produktfilm, Reise oder Musikvideo.
+
+<p align="center"><img src="bilder/mac-szenen.png" alt="Startansicht der Szenen mit Eingabefeld und eigenen Filmen" width="100%"></p>
 
 ## Audio
 
@@ -42,7 +50,7 @@ Prompts entwickeln und direkt in ein Studio übernehmen.
 
 Alle Ergebnisse an einem Ort, mit Favoriten und Vergleich. Auf Wunsch gesperrt mit Touch ID oder Code.
 
-<p align="center"><img src="bilder/mac-bibliothek.png" alt="Bibliothek mit sechs Medien" width="100%"></p>
+<p align="center"><img src="bilder/mac-bibliothek.png" alt="Bibliothek mit Bildern, Videos und Audio" width="100%"></p>
 
 ## Du wählst das Modell, du siehst den Preis
 
@@ -100,7 +108,7 @@ spctl -a -vv "/Applications/Frame+.app"
 
 ## Gut zu wissen
 
-Frame+ 0.0.13 ist eine Testversion. Das Repository enthält keinen Quellcode, nur Informationen und die fertige App. Die Aufnahmen zeigen Beispieldaten aus einer früheren Testversion, einzelne Ansichten können abweichen. Produktbilder, Musik und Stimme im Video sind mit Hilfe von KI entstanden.
+Frame+ 0.0.18 ist eine Testversion. Das Repository enthält keinen Quellcode, nur Informationen und die fertige App. Die Aufnahmen zeigen Version 0.0.18 mit Beispieldaten, die Wartezeit beim Generieren ist verkürzt. Das Werbevideo zeigt eine frühere Testversion. Die Beispielclips sowie Produktbilder, Musik und Stimme im Werbevideo sind mit Hilfe von KI entstanden.
 
 [Änderungen](CHANGELOG.md) · [Hilfe](SUPPORT.md) · [Sicherheit](SECURITY.md) · [Lizenzen von Drittkomponenten](LIZENZEN.md)
 

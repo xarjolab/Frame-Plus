@@ -4,7 +4,7 @@
 
 <p align="center"><a href="README.md">Deutsch</a> | <strong>English</strong> &nbsp;·&nbsp; <a href="https://arjolab.ch/apps/frame-plus/">arjolab.ch</a></p>
 
-<p align="center">macOS 26 or later · Apple silicon · signed and notarized by Apple · test version 0.0.13</p>
+<p align="center">macOS 26 or later · Apple silicon · signed and notarized by Apple · test version 0.0.18</p>
 
 Pick a model, write your prompt and see the estimated cost before anything starts. Your results stay in the library on your Mac.
 
@@ -22,9 +22,17 @@ From text or from your own references. Model, format and resolution sit right be
 
 Describe the scene and set length, format and resolution. Depending on the model, images, videos, audio or documents can serve as references.
 
-<p align="center"><img src="bilder/mac-video.png" alt="Video studio with references and prompt" width="100%"></p>
+<p align="center"><img src="bilder/video.gif" alt="Video studio: write a prompt, generate, progress in percent, finished clip" width="100%"></p>
 
-**Scenes.** Turn single clips into a film: storyboard, camera, light and colour, then export as one video.
+## Scenes
+
+Single clips become a film: storyboard, camera, light and colour, trimming and transitions, then one export as a single video.
+
+<p align="center"><img src="bilder/szenen.gif" alt="A film with four scenes, the storyboard moves from scene to scene" width="100%"></p>
+
+Start with your idea or with a ready-made workflow: short story, product film, trip or music video.
+
+<p align="center"><img src="bilder/mac-szenen.png" alt="Start view of Scenes with the prompt field and your films" width="100%"></p>
 
 ## Audio
 
@@ -42,7 +50,7 @@ Develop prompts and send them straight to a studio.
 
 All results in one place, with favourites and comparison. Lock it with Touch ID or a code if you like.
 
-<p align="center"><img src="bilder/mac-bibliothek.png" alt="Library with six media items" width="100%"></p>
+<p align="center"><img src="bilder/mac-bibliothek.png" alt="Library with images, videos and audio" width="100%"></p>
 
 ## You pick the model, you see the price
 
@@ -100,7 +108,7 @@ spctl -a -vv "/Applications/Frame+.app"
 
 ## Good to know
 
-Frame+ 0.0.13 is a test version. This repository holds no source code, only information and the finished app. Screenshots show sample data from an earlier test version in German, so some views may differ. Product images, music and voice in the video were made with the help of AI.
+Frame+ 0.0.18 is a test version. This repository holds no source code, only information and the finished app. Screenshots show version 0.0.18 in German with sample data; the waiting time while generating is shortened. The promo video shows an earlier test version. The sample clips and the product images, music and voice in the promo video were made with the help of AI.
 
 [Changelog](CHANGELOG.md) (German) · [Support](SUPPORT.md) · [Security](SECURITY.md) · [Third-party licences](LIZENZEN.md)
 

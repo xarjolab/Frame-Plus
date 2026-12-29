@@ -1,5 +1,15 @@
 # Änderungen
 
+## 0.0.18 (29. Dezember 2026)
+
+- Neue Startseite mit einer grossen Bühne, kurzen stummen Videoschleifen und den zuletzt verwendeten Modellen zuerst
+- Szenen: neue Startansicht mit deinen Filmen und vier fertigen Abläufen (Kurzgeschichte, Produktfilm, Reise, Musikvideo)
+- Szenen: Anfang und Ende kürzen, Tempo, Lautstärke, eigener Übergang je Szene, aus Schwarz ein- und in Schwarz ausblenden, dazu «Film ansehen» für alle Szenen zusammen
+- Szenen: Format nachträglich ändern und den Look einer Szene für alle übernehmen
+- Bild und Szenen mit demselben Seitenmenü wie Video; Favoriten sind jetzt eine Ansicht der Bibliothek
+- Das Licht für den Fortschritt läuft an der Kante des ganzen Menüs entlang, die Prozentzahl steht auch auf der Bühne und in der Warteschlange
+- Einstellungen neu geordnet, Modellkarte und Warnungen klarer, ruhigere Ansicht bei gesperrter Galerie
+
 ## 0.0.13 (29. Dezember 2026)
 
 - Behoben: FLUX und viele weitere Modelle von Kie.ai lehnten jede Datei mit «ist grösser als 0 MB» ab
